@@ -354,7 +354,7 @@
     }
     .role-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
     }
     .role-card {
@@ -727,6 +727,12 @@
                     <span class="role-icon" aria-hidden="true">🎨</span>
                     <strong>מנהל/ת קריאייטיב ולקוחות</strong>
                     <span>שאלון מלא לניהול לקוח, קריאייטיב, תהליכים ו-AI.</span>
+                  </label>
+                  <label class="role-card">
+                    <input type="radio" name="role" value="מנהל/ת סושיאל" required>
+                    <span class="role-icon" aria-hidden="true">📱</span>
+                    <strong>מנהל/ת סושיאל</strong>
+                    <span>יום צילום, גאנטים, ניהול לקוח, עבודה מול סטודיו ותיק עבודות.</span>
                   </label>
                 </div>
               </div>
@@ -1178,6 +1184,138 @@
                 </div>
               </section>
 
+<section id="socialQuestionnaire" class="hidden" aria-live="polite">
+<div class="panel" style="box-shadow:none; margin-bottom:22px;">
+<div class="panel-head"><div>
+<h2>מבחן קבלה - מנהל/ת סושיאל</h2>
+<p>משך מוערך: 60-75 דקות. המבחן בודק יכולת אמיתית לנהל סושיאל בסוכנות: הובלת יום צילום, בניית גאנט לשלושה מותגים, ניהול לקוח, עבודה מול סטודיו ועיצוב, ותיק עבודות. ענו מתוך ניסיון, בסדר פעולות ברור ועם החלטות קונקרטיות, לא בסיסמאות. אין צורך בתשובות ארוכות, יש צורך בתשובות מדויקות.</p>
+</div><span class="score-pill">100 נק׳</span></div></div>
+<div class="question-block section-intro">
+<div class="question-top"><h3>חלק א׳ - יום צילום</h3><span class="points">30 נק׳</span></div>
+<p class="hint">יום צילום הוא המקום שבו סושיאל טוב נולד או נשרף. כאן בודקים תכנון, ניהול סט וקבלת החלטות תחת לחץ.</p>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 1 - הכנה ליום צילום</h3><span class="points">10 נק׳</span></div>
+<div class="scenario"><p>לקוח: מותג טיפוח ישראלי (שמפו וסבונים טבעיים) שמוכר באיקומרס ובחנויות. הוזמן <strong>יום צילום אחד של 4 שעות בסטודיו שכור</strong>, עם 2 דוגמנים/ות וצלם/ת אחד/ת.</p><p>התוצרים הנדרשים: <strong>6 סרטונים</strong> לריל / טיקטוק (15-30 שניות) + <strong>12 תמונות סטילס</strong> לפיד. 3 מוצרים מרכזיים. הלקוח רוצה גם תוכן למודעות ממומנות.</p></div>
+<ol class="subitems"><li>מה אתם מכינים ומסגרים בשבוע שלפני הצילום? (בריף, תסריטים, רשימת שוטים, אישורים, פרופס, לוקיישן, זכויות והסכמות)</li><li>מי צריך להיות בסט ומה תפקיד כל אחד/ת?</li><li>מה אתם שולחים ללקוח ומה אתם דורשים ממנו לאשר מראש?</li></ol>
+<label for="social_shoot_q1">תשובה</label><textarea id="social_shoot_q1" name="social_shoot_q1" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 2 - סדר יום הצילום</h3><span class="points">10 נק׳</span></div>
+<div class="scenario"><p>המשיכו מהתרחיש של שאלה 1. הציוד כולל תאורה ורקע אחד קבוע, ויש החלפת בגדים / סט לדוגמניות.</p></div>
+<ol class="subitems"><li>בנו לוח זמנים מלא של 4 השעות (שעה לשעה): מה מצלמים ראשון ולמה, איפה מקבצים שוטים, איפה בונים בלוק של סטילס.</li><li>איפה אתם משאירים באפר בטיחות ומה התוכנית אם נגמר הזמן.</li><li>איך אתם מוודאים שיוצא מהיום תוכן ל-4 שבועות ולא ל-4 ימים?</li></ol>
+<label for="social_shoot_q2">תשובה</label><textarea id="social_shoot_q2" name="social_shoot_q2" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 3 - תקלות ביום הצילום</h3><span class="points">10 נק׳</span></div>
+<div class="scenario"><p>כתבו מה אתם עושים בכל אחד מהמצבים, מי מקבל החלטה, ומה אתם אומרים בפועל (משפט אחד לדוגמן/ית, ללקוח/ה ולצלם/ת).</p></div>
+<p class="hint">בכל תקלה: פעולה מיידית, מה אתם מוותרים עליו אם צריך, ומה הלקוח שומע ממכם ומתי.</p>
+<ol class="subitems"><li>אחד/ת הדוגמנים/ות מאחר/ת <strong>50 דקות</strong>, ו-30 דקות אחרי תחילת הצילום מתברר שהמוצר החשוב ביותר הגיע <strong>עם אריזה פגומה</strong>.</li><li>הלקוח/ה מגיע/ה לסט בלי להודיע, צופה במוניטור ומבקש/ת לשנות את הכיוון של שלושה סרטונים באמצע.</li><li>בסיום היום מתברר שבחצי מהסרטונים הסאונד לא שמיש.</li></ol>
+<label for="social_shoot_q3">תשובה</label><textarea id="social_shoot_q3" name="social_shoot_q3" data-required-when="social"></textarea>
+</div>
+<div class="question-block section-intro">
+<div class="question-top"><h3>חלק ב׳ - גאנט ותכנון תוכן: שלושה מותגים, שלושה עולמות</h3><span class="points">20 נק׳</span></div>
+<p class="hint">כאן לא בודקים כמות, בודקים חשיבה. לכל מותג תבנו <strong>גאנט קטן של 3 פוסטים בלבד</strong> (סה״כ 9), עם רעיון, כיוון וקופי. שלושה ורטיקלים שונים לגמרי, ואנחנו רוצים לראות איך אתם משנים שפה, קהל וזווית מעולם לעולם.</p>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 4 - שלושת המותגים</h3></div>
+<div class="brief-grid">
+<article class="brief-card"><h4>מותג 1 - Pelle Shelly (קוסמטיקה וטיפוח)</h4><p><a class="brief-link" href="https://www.instagram.com/pelle__shelly/" target="_blank" rel="noopener">פרופיל אינסטגרם</a></p><p>מותג קוסמטיקה וטיפוח של שלי. קהל יעד: נשים שמחפשות טיפוח אישי ואמין. <strong>חשוב:</strong> היכנסו לפרופיל, למדו את השפה, הצבעים והמוצרים, והתאימו אליהם. אנחנו בודקים אם אתם מזהים מותג ויודעים לדבר בשפה שלו. יעד: מכירות והגדלת קהילה נאמנת סביב המותג.</p></article>
+<article class="brief-card"><h4>מותג 2 - Life at Shufersal Group (מיתוג מעסיק)</h4><p><a class="brief-link" href="https://www.instagram.com/life.at.shufersal.group/" target="_blank" rel="noopener">פרופיל אינסטגרם</a></p><p>עמוד מיתוג המעסיק של קבוצת שופרסל, אחת מרשתות הקמעונאות הגדולות בישראל, עם אלפי עובדים בסניפים, בלוגיסטיקה ובמטה. קהל יעד: מועמדים פוטנציאליים ועובדים קיימים. יעד: למשוך מועמדים איכותיים ולהראות איך זה באמת לעבוד שם. שפה: אנושית, קרובה, אמינה, בלי קלישאות של "משפחה".</p></article>
+<article class="brief-card"><h4>מותג 3 - צליח רוטשילד (נדל״ן)</h4><p><a class="brief-link" href="https://www.instagram.com/saliah_rothschild/" target="_blank" rel="noopener">פרופיל אינסטגרם</a></p><p>קבוצת נדל״ן ותיקה (יותר מ-50 שנה) שבונה ומשווקת פרויקטי מגורים ברמת גן. קהל יעד: רוכשי דירות ומשקיעים, שרבים מהם "יושבים על הגדר" וממתינים. יעד: לידים איכותיים לפגישות, ולא רק קליקים. שפה: מדויקת, מכובדת, בטוחה.</p></article>
+</div>
+<p class="hint">היכנסו לפרופילים לפני שאתם כותבים. אתם מוזמנים להניח הנחות סבירות לגבי מה שלא ידוע לכם, ולציין אותן.</p>
+<p><strong>המשימה:</strong> לכל מותג, בנו גאנט של 3 פוסטים: תאריך, פלטפורמה (אינסטגרם / פייסבוק / טיקטוק), פורמט, זווית ורעיון, <strong>הקופי עצמו</strong> (כותרת + טקסט), מה מצולם / מעוצב, ו-CTA. מותר להוסיף שורה אחת על למה הפוסט הזה מגיע ביום הזה. עיצוב נקי ומסודר יעשה לכם טוב, אבל תוכן מנצח עיצוב.</p>
+<div class="field"><label for="social_gantt_link">לינק לגאנט (Google Sheets / Docs) עם שלושת המותגים *</label>
+<input id="social_gantt_link" name="social_gantt_link" type="url" placeholder="https://docs.google.com/..." data-required-when="social">
+<span class="hint">לינק אחד בלבד, 3 מותגים, 9 פוסטים בסך הכל. חובה לפתוח גישת צפייה לכל מי שיש לו את הלינק. (9 נק׳, 3 לכל מותג)</span></div>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 5 - חשיבה: Pelle Shelly (קוסמטיקה)</h3><span class="points">3 נק׳</span></div>
+<p class="hint">3-5 שורות מספיקות. אנחנו מחפשים חשיבה, לא אריכות.</p>
+<ol class="subitems"><li>מי הקהל שאתם מדברים אליו, ומה הדבר היחיד שאתם רוצים שיזכור?</li><li>למה בחרתם בשלושת הפוסטים האלה ובסדר הזה? איך הם משלימים זה את זה?</li><li>במה השפה כאן שונה מהשפה של שני המותגים האחרים?</li></ol>
+<label for="social_brand_thinking_cosmetics">תשובה</label><textarea id="social_brand_thinking_cosmetics" name="social_brand_thinking_cosmetics" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 6 - חשיבה: Life at Shufersal (מיתוג מעסיק)</h3><span class="points">3 נק׳</span></div>
+<p class="hint">3-5 שורות מספיקות. אנחנו מחפשים חשיבה, לא אריכות.</p>
+<ol class="subitems"><li>מי הקהל שאתם מדברים אליו, ומה הדבר היחיד שאתם רוצים שיזכור?</li><li>למה בחרתם בשלושת הפוסטים האלה ובסדר הזה? איך הם משלימים זה את זה?</li><li>במה השפה כאן שונה מהשפה של שני המותגים האחרים?</li></ol>
+<label for="social_brand_thinking_supermarket">תשובה</label><textarea id="social_brand_thinking_supermarket" name="social_brand_thinking_supermarket" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 7 - חשיבה: צליח רוטשילד (נדל״ן)</h3><span class="points">3 נק׳</span></div>
+<p class="hint">3-5 שורות מספיקות. אנחנו מחפשים חשיבה, לא אריכות.</p>
+<ol class="subitems"><li>מי הקהל שאתם מדברים אליו, ומה הדבר היחיד שאתם רוצים שיזכור?</li><li>למה בחרתם בשלושת הפוסטים האלה ובסדר הזה? איך הם משלימים זה את זה?</li><li>במה השפה כאן שונה מהשפה של שני המותגים האחרים?</li></ol>
+<label for="social_brand_thinking_realestate">תשובה</label><textarea id="social_brand_thinking_realestate" name="social_brand_thinking_realestate" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 8 - תסריט ריל</h3><span class="points">2 נק׳</span></div>
+<div class="scenario"><p>בחרו <strong>אחד</strong> משלושת המותגים וכתבו תסריט לריל של עד 25 שניות: פתיח (3 השניות הראשונות), סצנות, טקסט על המסך / קריינות, וסיום. ציינו לאיזה מותג זה.</p></div>
+<label for="social_reel_script">תשובה</label><textarea id="social_reel_script" name="social_reel_script" data-required-when="social"></textarea>
+</div>
+<div class="question-block section-intro">
+<div class="question-top"><h3>חלק ג׳ - ניהול לקוח סושיאל</h3><span class="points">20 נק׳</span></div>
+<p class="hint">לקוח/ה לא קונה "פוסטים", אלא ביטחון ותוצאות. בודקים אם אתם יודעים לשמור על שניהם.</p>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 9 - "אני לא רואה תוצאות"</h3><span class="points">7 נק׳</span></div>
+<div class="scenario"><p>אחרי חודשיים של פעילות, בעל/ת העסק כותב/ת בוואטסאפ:</p><div class="quote">“הפוסטים יפים אבל אני לא רואה שזה מביא לי לקוחות. השכן שלי עושה ריילס מהטלפון ויש לו יותר לייקים. על מה אני משלם/ת?”</div></div>
+<ol class="subitems"><li>כתבו את התגובה המלאה שתשלחו.</li><li>אילו 3 מדדים תציגו, ואילו מדדים תשאירו בצד ולמה?</li><li>איך תשנו את הציפיות שלה לגבי מה סושיאל אמור להביא, בלי להישמע מתגונן/ת?</li></ol>
+<label for="social_client_q1">תשובה</label><textarea id="social_client_q1" name="social_client_q1" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 10 - שינויים של הרגע האחרון</h3><span class="points">7 נק׳</span></div>
+<div class="scenario"><p>יום חמישי, 15:00. הלקוח מחזיר 5 הערות על קרוסלה שאושרה מוקדם יותר, ודורש שתעלה ביום ראשון בבוקר. אחת ההערות: להוסיף את הכיתוב “התוצאות מובטחות ב-100%”. שתיים אחרות מצריכות עיצוב מחדש, והמעצב/ת בחופשה עד יום ראשון.</p></div>
+<ol class="subitems"><li>מה אתם עושים בשעות הקרובות?</li><li>איך אתם מתייחסים לכיתוב ה“מובטחות ב-100%”?</li><li>מה אתם אומרים ללקוח, ומה אתם משנים בתהליך כדי שזה לא יחזור?</li></ol>
+<label for="social_client_q2">תשובה</label><textarea id="social_client_q2" name="social_client_q2" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 11 - תגובה שלילית בפומבי</h3><span class="points">6 נק׳</span></div>
+<div class="scenario"><p>ערב שבת, 22:00. לקוח/ה כותב/ת תגובה כועסת מתחת לפוסט ממומן שמקבל חשיפה גבוהה: “הזמנתי לפני שבועיים ועדיין לא קיבלתי כלום. שירות גרוע!!!”. אחרים כבר מגיבים לה בלייקים.</p></div>
+<ol class="subitems"><li>מה אתם עושים עכשיו, ומה ממתינים איתו עד הבוקר?</li><li>כתבו את התגובה הפומבית ואת ההודעה הפרטית.</li><li>מה אתם מעבירים ללקוח (העסק) ואיך, ומה על הלקוח/ה להחליט?</li></ol>
+<label for="social_client_q3">תשובה</label><textarea id="social_client_q3" name="social_client_q3" data-required-when="social"></textarea>
+</div>
+<div class="question-block section-intro">
+<div class="question-top"><h3>חלק ד׳ - עיצוב ועבודה מול סטודיו</h3><span class="points">20 נק׳</span></div>
+<p class="hint">סושיאל טוב נשען על סטודיו שעובד טוב. בודקים עין, שפה מקצועית וניהול תהליך מול מעצבים.</p>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 12 - פידבק למעצב/ת</h3><span class="points">8 נק׳</span></div>
+<div class="scenario"><p>המעצב/ת שלח/ה 3 עיצובים לקרוסלה של מבצע. הבעיות שאתם מזהים: (1) הלוגו קטן ומוסתר בפינה, (2) יותר מדי טקסט בשקף הראשון ולא ברור מה ההצעה, (3) גוון הכפתור לא תואם את צבעי המותג, (4) התמונה של המוצר נחתכה בחלק העליון, (5) המעצב/ת עובד/ת מעל שעתיים ואיחר/ה ביום.</p></div>
+<ol class="subitems"><li>כתבו את הפידבק המלא כפי שתשלחו אותו למעצב/ת (מסודר, ברור, בלי להתנשא).</li><li>מה אתם מבקשים לתקן קודם ומה יכול לחכות?</li><li>איך אתם מתייחסים לאיחור ולעומס בלי לפגוע בעבודה המשותפת?</li></ol>
+<label for="social_design_q1">תשובה</label><textarea id="social_design_q1" name="social_design_q1" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 13 - עומס בסטודיו</h3><span class="points">6 נק׳</span></div>
+<div class="scenario"><p>מחר בבוקר הסטודיו צריך להספיק עיצובים לשלושה לקוחות: (א) קרוסלת השקת מוצר, שמודעות ממומנות אמורות לעלות איתה, (ב) 4 סטוריז לפרסום תוכן שוטף, (ג) באנר לאתר של לקוח שביקש “אם אפשר”. למעצב/ת יש קיבולת לשניים בלבד.</p></div>
+<ol class="subitems"><li>איך אתם מחליטים מה נכנס ומה נדחה?</li><li>מה אתם אומרים לשני הלקוחות ולמעצב/ת?</li><li>איזה מידע על העומס הייתם רוצים לדעת מראש כדי שהמצב לא יקרה?</li></ol>
+<label for="social_design_q2">תשובה</label><textarea id="social_design_q2" name="social_design_q2" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 14 - בריף עיצוב</h3><span class="points">6 נק׳</span></div>
+<div class="scenario"><p>כתבו <strong>בריף עיצוב קצר</strong> לקרוסלה של 7 שקפים שמסבירה למה לבחור שמפו מוצק במקום נוזלי.</p></div>
+<p class="hint">בריף טוב כולל: מטרה, קהל, מסר מרכזי, מבנה שקף-שקף, טקסטים מדויקים, הנחיות ויזואליות והתאמה למותג, פורמט ומידות, וקריאה לפעולה.</p>
+<label for="social_design_q3">תשובה</label><textarea id="social_design_q3" name="social_design_q3" data-required-when="social"></textarea>
+</div>
+<div class="question-block section-intro">
+<div class="question-top"><h3>חלק ה׳ - תיק עבודות ו-AI</h3><span class="points">10 נק׳</span></div>
+<p class="hint">אנחנו רוצים לראות מה עשיתם בפועל ואיך אתם חושבים על העבודה שלכם.</p>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 15 - תיק עבודות</h3><span class="points">6 נק׳</span></div>
+<div class="field"><label for="social_portfolio_link">לינק לתיק עבודות / דוגמאות עבודה בסושיאל *</label>
+<input id="social_portfolio_link" name="social_portfolio_link" type="url" placeholder="https://" data-required-when="social">
+<span class="hint">דף ציבורי, מצגת, Drive או פרופילים שניהלתם. אם הלקוחות חסויים, סמנו זאת וצרפו דוגמאות שניתן להראות.</span></div>
+<ol class="subitems"><li>בחרו 2 עבודות מהתיק. לכל אחת: מה היה האתגר, מה תפקידכם בדיוק (מה עשיתם ומה עשו אחרים), ומה היו התוצאות.</li><li>איזו עבודה בתיק אתם הכי פחות גאים בה היום, ומה הייתם עושים אחרת?</li></ol>
+<label for="social_portfolio_q1">תשובה</label><textarea id="social_portfolio_q1" name="social_portfolio_q1" data-required-when="social"></textarea>
+</div>
+<div class="question-block">
+<div class="question-top"><h3>שאלה 16 - AI בעבודת סושיאל</h3><span class="points">4 נק׳</span></div>
+<ol class="subitems"><li>איפה בתהליך של ניהול סושיאל אתם משתמשים ב-AI היום (דוגמה אחת מפורטת: הכלי, הפרומפט או ההוראה, והתוצאה)?</li><li>איפה אתם <strong>לא</strong> משתמשים בו ולמה?</li></ol>
+<label for="social_ai_q1">תשובה</label><textarea id="social_ai_q1" name="social_ai_q1" data-required-when="social"></textarea>
+</div>
+</section>
+
               <div class="question-block">
                 <div class="question-top"><h3>פרטים אישיים</h3><span class="points">חובה</span></div>
                 <div class="field"><label for="fullName">שם מלא *</label><input id="fullName" name="full_name" autocomplete="name" required></div>
@@ -1232,6 +1370,8 @@
     const WEBHOOK_URL = 'https://n8n.youngmedia.co.il/webhook/10a42c29-79d4-439d-b90b-c03081283211';
     const CREATIVE_ROLE = 'מנהל/ת קריאייטיב ולקוחות';
     const PPC_ROLE = 'מנהל/ת קמפיינים ממומנים';
+    const SOCIAL_ROLE = 'מנהל/ת סושיאל';
+    const ROLE_FLAGS = { social: SOCIAL_ROLE, ppc: PPC_ROLE, creative: CREATIVE_ROLE };
     // Direct backup write, independent of n8n (public.form_submissions, anon-insert-only RLS).
     const SUPABASE_URL = 'https://bdpglukfupgctsdkaang.supabase.co/rest/v1/form_submissions';
     const SUPABASE_ANON_KEY = 'sb_publishable_QcZI_LxJZqOmrBf80be00g_gAUJwj2c';
@@ -1256,6 +1396,7 @@
     const form = document.getElementById('candidateForm');
     const creativeQuestionnaire = document.getElementById('creativeQuestionnaire');
     const ppcQuestionnaire = document.getElementById('ppcQuestionnaire');
+    const socialQuestionnaire = document.getElementById('socialQuestionnaire');
     const statusEl = document.getElementById('formStatus');
     const submitBtn = document.getElementById('submitBtn');
     const formAlert = document.getElementById('formAlert');
@@ -1269,17 +1410,29 @@
       const selectedRole = document.querySelector('input[name="role"]:checked')?.value || '';
       const isCreative = selectedRole === CREATIVE_ROLE;
       const isPpc = selectedRole === PPC_ROLE;
+      const isSocial = selectedRole === SOCIAL_ROLE;
       creativeQuestionnaire.classList.toggle('hidden', !isCreative);
       ppcQuestionnaire.classList.toggle('hidden', !isPpc);
+      socialQuestionnaire.classList.toggle('hidden', !isSocial);
       document.querySelectorAll('[data-required-when]').forEach(field => {
-        field.required = field.dataset.requiredWhen === (isCreative ? 'creative' : isPpc ? 'ppc' : '');
+        field.required = field.dataset.requiredWhen === (isCreative ? 'creative' : isPpc ? 'ppc' : isSocial ? 'social' : '');
       });
-      return isCreative || isPpc;
+      return isCreative || isPpc || isSocial;
     }
 
     document.querySelectorAll('input[name="role"]').forEach(input => {
       input.addEventListener('change', syncQuestionnaireForRole);
     });
+
+    // Link flag: ?role=social | ppc | creative preselects the role (same link, different flag).
+    // Applied before autosave restore, so a returning candidate's saved choice still wins.
+    (function applyRoleFlag() {
+      const flag = (new URLSearchParams(window.location.search).get('role') || '').toLowerCase();
+      const target = ROLE_FLAGS[flag];
+      if (!target) return;
+      const input = Array.from(document.querySelectorAll('input[name="role"]')).find(i => i.value === target);
+      if (input) { input.checked = true; syncQuestionnaireForRole(); }
+    })();
 
     window.addEventListener('pageshow', syncQuestionnaireForRole);
 
@@ -1313,7 +1466,8 @@
 
       const isCreative = roleInput.value === CREATIVE_ROLE;
       const isPpc = roleInput.value === PPC_ROLE;
-      const roleKey = isCreative ? 'creative' : isPpc ? 'ppc' : '';
+      const isSocial = roleInput.value === SOCIAL_ROLE;
+      const roleKey = isCreative ? 'creative' : isPpc ? 'ppc' : isSocial ? 'social' : '';
 
       if (roleKey) {
         const questionnaireFields = Array.from(document.querySelectorAll('[data-required-when="' + roleKey + '"]'));
@@ -1593,7 +1747,24 @@
           ppc_lead_q2: data.ppc_lead_q2 || '',
           ppc_lead_q3: data.ppc_lead_q3 || '',
           ppc_lead_q4: data.ppc_lead_q4 || '',
-          ppc_lead_q5: data.ppc_lead_q5 || ''
+          ppc_lead_q5: data.ppc_lead_q5 || '',
+          social_shoot_q1: data.social_shoot_q1 || '',
+          social_shoot_q2: data.social_shoot_q2 || '',
+          social_shoot_q3: data.social_shoot_q3 || '',
+          social_gantt_link: data.social_gantt_link || '',
+          social_brand_thinking_cosmetics: data.social_brand_thinking_cosmetics || '',
+          social_brand_thinking_supermarket: data.social_brand_thinking_supermarket || '',
+          social_brand_thinking_realestate: data.social_brand_thinking_realestate || '',
+          social_reel_script: data.social_reel_script || '',
+          social_client_q1: data.social_client_q1 || '',
+          social_client_q2: data.social_client_q2 || '',
+          social_client_q3: data.social_client_q3 || '',
+          social_design_q1: data.social_design_q1 || '',
+          social_design_q2: data.social_design_q2 || '',
+          social_design_q3: data.social_design_q3 || '',
+          social_portfolio_link: data.social_portfolio_link || '',
+          social_portfolio_q1: data.social_portfolio_q1 || '',
+          social_ai_q1: data.social_ai_q1 || ''
         },
         internal_score: {
           client_management: '',
@@ -1606,6 +1777,11 @@
           ppc_client_management: '',
           ppc_ai: '',
           ppc_team_lead: '',
+          social_shoot_day: '',
+          social_gantt: '',
+          social_client_management: '',
+          social_design_studio: '',
+          social_portfolio_ai: '',
           total: ''
         },
         tracking,
